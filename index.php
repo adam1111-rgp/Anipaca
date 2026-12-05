@@ -3,6 +3,13 @@
  * Zanora-compatible comment AJAX API
  * Routes: /ajax/comment/{action}/{id?}
  */
+
+// السطرين دول هما السر: لو الرابط فاضي أو مش طالب تعليقات، نوديه للصفحة الرئيسية فوراً
+if (empty($_GET['__path']) && empty($_GET['slug'])) {
+    header('Location: /home.php');
+    exit;
+}
+
 require_once($_SERVER['DOCUMENT_ROOT'] . '/_config.php');
 require_once($_SERVER['DOCUMENT_ROOT'] . '/src/ajax/cm-up.php');
 require_once(__DIR__ . '/render.php');
