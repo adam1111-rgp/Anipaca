@@ -48,7 +48,7 @@ $instagram = "https://www.instagram.com/pxr15_";
 
 // Catalog API: local Jikan/MAL adapter (zen-api removed — metadata only, no streams)
 
-$zpi = $websiteUrl . "/src/api";
+$zpi = "https://zen-api-brown.vercel.app/";
 
 
 
