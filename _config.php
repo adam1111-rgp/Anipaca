@@ -1,7 +1,7 @@
 <?php 
 
 
-$conn = new mysqli("mysql.railway.internal", "root", "glhhgVpotyVJBMMRgaoUC0rFuQsYdZnc", "railway");
+$conn = new mysqli(getenv('DB_HOST'), getenv('DB_USER'), getenv('DB_PASS'), getenv('DB_NAME'));
 
 
 
