@@ -1,7 +1,7 @@
 <?php 
 
 
-$conn = new mysqli("mysql.railway.internal", "root", "glhhgVpotyVJBMMRgaoUC0rFuQsYdZnc", "railway");
+$conn = new mysqli("mysql.railway.internal", "root", "glhhgVpotyVJBMmRgaoUcOrfuQsYdZnc", "railway");
 
 
 
