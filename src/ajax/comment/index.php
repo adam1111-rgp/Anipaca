@@ -5,7 +5,7 @@
  */
 require_once($_SERVER['DOCUMENT_ROOT'] . '/_config.php');
 require_once($_SERVER['DOCUMENT_ROOT'] . '/src/ajax/cm-up.php');
-require_once(__DIR__ . '/src/ajax/comment/render.php');
+require_once(__DIR__ . '/render.php');
 
 header('Content-Type: application/json; charset=utf-8');
 header('Access-Control-Allow-Origin: *');
