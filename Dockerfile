@@ -8,5 +8,8 @@ RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf
 
 COPY . /var/www/html/
 
+# السر هنا: نعمل نسخة من render.php في المسار الرئيسي عشان الكود يلاقيه
+RUN cp /var/www/html/src/ajax/comment/render.php /var/www/html/render.php
+
 ENV PORT=8080
 EXPOSE ${PORT}
