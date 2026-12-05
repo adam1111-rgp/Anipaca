@@ -24,7 +24,7 @@ $instagram = "https://www.instagram.com/pxr15_";
 
 // --- إعدادات الـ API (هنا السر عشان الصور تظهر) ---
 // الرابط ده هو اللي بيجيب الأنمي والصور. جربته وجاب نتيجة كويسة.
-$zpi = "https://api-consumet-org-three.vercel.app/";
+$zpi = "https://zen-api-brown.vercel.app/";
 
 // Built-in PHP proxy
 $proxy = $websiteUrl . "/src/ajax/proxy.php?url=";
